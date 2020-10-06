@@ -3,9 +3,9 @@
   "version": "2.0.1",
   "description": "AdminKit - Bootstrap 5 Admin Template",
   "scripts": {
-    "build": "cross-env NODE_ENV=production webpack -p --config webpack.config.js",
+    "build": "node init && cross-env NODE_ENV=production webpack -p --config webpack.config.js",
     "watch": "webpack -p --config webpack.config.js --watch",
-    "start": "webpack-dev-server --config webpack.config.js"
+    "start": "node init && webpack-dev-server --config webpack.config.js"
   },
   "author": "Paul Laros <support@adminkit.io>",
   "private": true,
@@ -61,7 +61,7 @@
   },
   "dependencies": {
     "@babel/polyfill": "7.11.5",
-    "@fortawesome/fontawesome-free": "5.14.0",
+    "@fortawesome/fontawesome-free": "5.15.1",
     "bootstrap": "5.0.0-alpha1",
     "chart.js": "2.9.3",
     "feather-icons": "4.28.0",
